@@ -12,13 +12,19 @@ Squid maintains it now.
 
 This patch stands on **Lani27's** work. Their
 [original English patch](https://github.com/Lani27/lord-of-mysteries-english-patch)
-(2.7.6 and earlier) built almost everything this release still relies on:
+(2.7.6 and earlier) built almost everything this release still relies on, and Lani27 kindly
+handed over the full project so it could continue:
 
-- the mod loader that lets the game load English text at startup;
-- about 149,000 Chinese-to-English translations covering quests, items, skills, menus and dialogue;
-- the original runtime fixes: menu, settings and chat tweaks, the server schedule fix, the DLSS menu
-  unlock and the Lord of Mysteries Combat Meter (DPS meter);
-- the pre-made English images and the original patcher design.
+- **Source code:** the original patcher, the mod loader that lets the game load English text at
+  startup, the Lua runtime fixes (menu, settings and chat tweaks, the server schedule fix, the DLSS
+  menu unlock), the Lord of Mysteries Combat Meter (DPS meter), and the authoring and build tools.
+  This release keeps Lani27's runtime code and builds on their design.
+- **Translations:** about 149,000 Chinese-to-English translations covering quests, items, skills,
+  menus and dialogue, plus their glossary of official terms.
+- **Images:** the English versions of images with Chinese lettering. That covers rarity badges, dice
+  results, fusion and match results, achievements, HUD labels and more, along with the recipes that
+  map each image to its game texture. This release shows Lani27's artwork in game through a
+  runtime picture swap instead of editing game archives.
 
 Lani27 stepped away after the late-2026 game update undid much of the patch. This release
 picks up from there with their translations included as they were. Thank you, Lani27.
@@ -103,8 +109,9 @@ run the launcher's Repair/Verify once and then uninstall again.
 
 ## Known limitations
 
-- Some text is drawn into images, such as the critical-hit popup, Relic rarity badges and Fighting Evil
-  card rows. Those images stay in Chinese for now.
+- Some text is drawn into images. Lani27's English artwork is being brought back through the runtime
+  picture swap. Until then, and for images with no English version yet (such as the combat critical-hit
+  popup), these images stay in Chinese.
 - Server announcements aren't translated yet.
 - After a big game update, new or changed text appears in Chinese until it's reviewed and released.
 - Player names are left as players typed them.
