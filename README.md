@@ -66,13 +66,19 @@ web novel wherever one exists, replacing the old patch's spellings. A few exampl
 
 Hundreds of existing lines were updated to use the chosen terms consistently.
 
-### Text that fits
-- The new **TextFit** add-on resizes and wraps English text automatically, so it stops spilling out of
+### Text that fits (optional)
+- The new optional **TextFit** add-on resizes and wraps English text automatically, so it stops spilling out of
   buttons, cards, tabs and panels. It keeps text as large as possible, wraps before it shrinks, keeps
   font sizes consistent within a menu and never squashes letters sideways.
 - It also covers event banners, shop cards, books, Pathway Conversion, Fool's Gambit and boxes that look
   scrollable but aren't.
-- NOTE: This feature does result in additional latency that may impact DPS. Installation of this is optional  
+- TextFit is **off by default**. It works live while you play, so it can slow the game down a little.
+  The installer asks whether you want it, and you can switch it on or off at any time with menu option **6**.
+
+### English images
+- Many picture labels with Chinese lettering now show Lani27's English artwork, including rarity badges,
+  dice results, fusion and match results, achievements and HUD labels. The swap happens in game, so no game
+  files are edited for it.
 
 ### Built to survive game updates
 Every fix now lives in its own data file instead of being edited into the game by hand. After a game
@@ -88,36 +94,61 @@ update, the patch's tools:
 - **Repair** re-applies the patch after a game update or after the launcher's Repair/Verify.
 - **Safety:** it refuses to run while the game is open, checks every byte before changing it, keeps backups
   and recovers if your PC loses power partway through.
-- **Upgrades in place.** It takes over an existing 2.7.6 install, so you don't need to uninstall that first.
+- **No need for Lani's 2.7.6.** This installer contains everything. If you already have 2.7.6, it takes over that
+  install, so you don't need to uninstall it first. Don't run the old 2.7.6 patcher afterwards.
+- **Other launchers.** Some launchers (such as the official one) keep a downloaded copy of the game's startup
+  code. Since 2.8.1 the installer finds whichever copy your game actually uses.
 
 ---
 
 ## Install
 
-1. Download **LoTM-English-Patch-Installer.exe** from the latest release.
+1. Download **LoTM-English-Patch-Installer.exe** and **lotm-english-patch-<version>.zip** from the latest
+   release and put them in the same folder. (If only the .exe is there, it downloads the zip itself.)
 2. Close the game. The launcher can stay open.
 3. Run the installer and choose **1) Install or update**.
    - If Windows shows "Windows protected your PC", click **More info → Run anyway**. Fan tools aren't
      code-signed, so Windows shows this for them.
+4. When asked, choose whether to turn on **TextFit**, which fits text into buttons and panels but may slow
+   the game a little. You can change this later with option **6**.
 
-**After a game update:** run the installer again and choose **2) Repair**. If it says the update changed
-the game's startup code, wait for a new patch release.
+**After a game update:** run the installer again and choose **2) Repair**.
 
-**Uninstall:** run the installer and choose **4) Uninstall**. If you came from 2.7.6, it may ask you to
-run the launcher's Repair/Verify once and then uninstall again.
+**Uninstall:** run the installer and choose **4) Uninstall**. It puts the original game files back.
+(Installs made by the old 2.7.6 patcher are fully restored once you've run 1) Install or update with 2.8.1 or later.)
+
+### If the installer says it "doesn't support your copy of the game's startup code"
+
+Nothing was changed and the game still runs in Chinese. This means your game's startup code is a version the
+patch doesn't know yet, usually right after a big game update.
+
+1. Let the launcher finish any download, close the game, and run the installer again.
+2. If that doesn't help, run the launcher's **Repair / Verify files**, then run the installer again.
+3. Still failing? Open an issue on the [Issues](../../issues) tab with your launcher (TapTap, Bilibili or
+   official), the full error text, and the size in bytes of `C7\Content\Paks\pakchunk0-Windows.pak`
+   (right-click it, Properties). A patch update can then add support.
 
 ---
 
 ## Known limitations
 
-- Some text is drawn into images. Lani27's English artwork is being brought back through the runtime
-  picture swap. Until then, and for images with no English version yet (such as the combat critical-hit
-  popup), these images stay in Chinese.
+- Some images with Chinese lettering have no English version yet, such as the combat critical-hit popup.
+  Those stay in Chinese.
 - Server announcements aren't translated yet.
 - After a big game update, new or changed text appears in Chinese until it's reviewed and released.
-- Player names are left as players typed them.
+- **Performance.** The patch translates text (and, with TextFit on, resizes it) live while you play, so expect some slowdown,
+  especially when menus open or a lot of text appears at once. In combat this can mean a small loss in
+  DPS. Use it at your own risk.
+
+## Help improve the patch
+
+If you find text that's still in Chinese, or text or layout problems that get in the way of playing or
+understanding the game, please take screenshots and post them in the [Issues](../../issues) tab of this page. Examples include text overflowing a
+button, overlapping words or cut-off sentences. Note which screen or menu each one is from. Collecting
+several in one report helps the most, and it's the best way for issues to get found and fixed in future
+releases.
 
 ## Disclaimer
 
 This is an unofficial fan project, not affiliated with the game's developer or publisher. It changes
-game files in the same way the 2.7.6 patch did. Use it at your own risk.
+game files in the same way the 2.7.6 patch did, and it may slow the game down. Use it at your own risk.
