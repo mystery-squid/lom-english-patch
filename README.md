@@ -72,6 +72,7 @@ Hundreds of existing lines were updated to use the chosen terms consistently.
   font sizes consistent within a menu and never squashes letters sideways.
 - It also covers event banners, shop cards, books, Pathway Conversion, Fool's Gambit and boxes that look
   scrollable but aren't.
+- NOTE: This feature does result in additional latency that may impact DPS. Installation of this is optional  
 
 ### Built to survive game updates
 Every fix now lives in its own data file instead of being edited into the game by hand. After a game
