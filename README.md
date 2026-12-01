@@ -4,7 +4,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 It continues the English patch that **Lani27** built and maintained up to version 2.7.6.
 Squid maintains it now.
 
-> **Status:** 2.8.0 is in testing. Release files will appear under [Releases](../../releases).
+> **Status:** 2.8.2 is the current release (in testing). Get it from [Releases](../../releases).
 
 ---
 
@@ -28,6 +28,62 @@ handed over the full project so it could continue:
 
 Lani27 stepped away after the late-2026 game update undid much of the patch. This release
 picks up from there with their translations included as they were. Thank you, Lani27.
+
+---
+
+## What's new in 2.8.2
+
+- **New installer window.** Status at a glance (installed version, whether the game hook works, whether all
+  files are OK), a short list of what's new next to the update button, a TextFit on/off switch, and one button to
+  install or update. Repair, Uninstall and a Help page (with a link to report bugs) are one click away. It also
+  finds the game automatically in the usual TapTap and official-launcher folders. The old text menu is still
+  there for troubleshooting (`LoTM-English-Patch-Installer.exe --console`).
+- **TextFit now uses fixed rules only**, so it no longer measures and resizes text live, which caused lag.
+  New hand-tuned sizes for the Skills, Cult, Exploration, Mysterious World and in-battle skill bar screens,
+  and the bottom-right HUD buttons no longer touch. More menus are added each release.
+- **Safer updates.** A release can now require a minimum installer version. Older installers stop and point
+  you to the new one instead of installing with outdated startup rules. If you're on 2.8.1, download the new
+  installer once.
+
+---
+
+## What's new in 2.8.1
+
+### Installer fixes
+- **Works with the official launcher and other launcher builds.** Some players got "the game update replaced
+  the startup file the patch hooks into" and their game stayed in Chinese. Their launcher keeps a downloaded
+  copy of the game's startup code, and the game uses that copy instead of the main game file. The installer
+  now finds whichever copy your game actually uses and hooks that one.
+- **Clearer error.** If your game's startup code is still a version the patch doesn't know, the installer
+  explains what to do (see [below](#if-the-installer-says-it-doesnt-support-your-copy-of-the-games-startup-code)).
+- **Full uninstall** now puts the original game files back, including for installs that started with 2.7.6.
+- Harmless "skipping" messages are worded calmly, and you don't need Lani's 2.7.6 installed first.
+
+### Translation fixes
+- **Pathways and Sequences** checked against the novel: Creeping Hunger is "Hanged Man pathway", Black Emperor
+  Pathway (was Justiciar), Demoness pathway (Sequence 7 stays Witch), Marauder Pathway (was Thief), Secrets
+  Suppliant, and Sequence names Trickmaster, Psychiatrist, Spirit Guide, Light Suppliant, Secrets Sorcerer,
+  Scribe and Telepathist.
+- **Names and places:** Seeka (was Xiga), Royale (was Luo Yao), Kenley, Mrs. Smyrin, Klarman, Shaman King,
+  Hayley, Siatas, Khoy University and Khoy River.
+- **Sealed Artifacts:** Tinder (was Kindling / "the Spark" / Fire Seed), Corpse Cathedral, Mental Terror Candle,
+  Murloc Cufflink, Quill of Alzuhod, Angel of Concealment, Staff of the Stars, Die of Probability, Unshadowed
+  Crucifix, Antigonus Family Notebook and Mutated Sun Sacred Emblem.
+- These names are also fixed in English text the old dictionary already put on screen, and in speaker lines
+  such as "Name: text".
+- **Split decorative titles** (a big first character plus the rest) are translated now, e.g. the dungeon loot
+  heading "Auction & Distribution".
+- **Picture titles** drawn as effects (such as the dungeon "Challenge Complete" logo) can be swapped for English art.
+
+### TextFit rebuilt for performance
+- TextFit no longer measures and resizes every piece of text while you play. It now applies **fixed sizes and
+  line breaks** to a list of known problem labels (431 so far), which is much lighter on the game.
+- Only a few screens where the text length really varies still fit automatically: books, login event banners,
+  Pathway Conversion and the Sealed Artifact Archive.
+- New fixes: the Explore and Sustain War Skills HUD buttons no longer touch, Fool's Gambit portraits aren't
+  squashed, and the Relics and Shop screens have hand-tuned sizes.
+- **Still in progress:** hand-tuned rules for more problem areas are being added release by release. If text
+  still spills out somewhere, please report it with a screenshot (see "Help improve the patch").
 
 ---
 
@@ -72,8 +128,10 @@ Hundreds of existing lines were updated to use the chosen terms consistently.
   font sizes consistent within a menu and never squashes letters sideways.
 - It also covers event banners, shop cards, books, Pathway Conversion, Fool's Gambit and boxes that look
   scrollable but aren't.
-- TextFit is **off by default**. It works live while you play, so it can slow the game down a little.
-  The installer asks whether you want it, and you can switch it on or off at any time with menu option **6**.
+- Since 2.8.1, TextFit mostly applies fixed sizes to known problem labels instead of resizing everything live
+  (see "What's new in 2.8.1").
+- TextFit is **off by default**. It can still slow the game down a little.
+  You can switch it on or off at any time with the TextFit switch in the installer window.
 
 ### English images
 - Many picture labels with Chinese lettering now show Lani27's English artwork, including rarity badges,
@@ -106,23 +164,23 @@ update, the patch's tools:
 1. Download **LoTM-English-Patch-Installer.exe** and **lotm-english-patch-<version>.zip** from the latest
    release and put them in the same folder. (If only the .exe is there, it downloads the zip itself.)
 2. Close the game. The launcher can stay open.
-3. Run the installer and choose **1) Install or update**.
+3. Run the installer.
    - If Windows shows "Windows protected your PC", click **More info → Run anyway**. Fan tools aren't
      code-signed, so Windows shows this for them.
-4. When asked, choose whether to turn on **TextFit**, which fits text into buttons and panels but may slow
-   the game a little. You can change this later with option **6**.
+4. Check that the game folder at the top is right (or press **Find automatically** / **Browse…**), choose whether
+   **TextFit** is on, and press **Install English patch**.
 
-**After a game update:** run the installer again and choose **2) Repair**.
+**After a game update:** open the installer and press **Repair**.
 
-**Uninstall:** run the installer and choose **4) Uninstall**. It puts the original game files back.
-(Installs made by the old 2.7.6 patcher are fully restored once you've run 1) Install or update with 2.8.1 or later.)
+**Uninstall:** open the installer and press **Uninstall**. It puts the original game files back.
+(Installs made by the old 2.7.6 patcher are fully restored once you've run Install with 2.8.1 or later.)
 
 ### If the installer says it "doesn't support your copy of the game's startup code"
 
 Nothing was changed and the game still runs in Chinese. This means your game's startup code is a version the
 patch doesn't know yet, usually right after a big game update.
 
-1. Let the launcher finish any download, close the game, and run the installer again.
+1. Let the launcher finish any download, close the game, and press Install again.
 2. If that doesn't help, run the launcher's **Repair / Verify files**, then run the installer again.
 3. Still failing? Open an issue on the [Issues](../../issues) tab with your launcher (TapTap, Bilibili or
    official), the full error text, and the size in bytes of `C7\Content\Paks\pakchunk0-Windows.pak`
