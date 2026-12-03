@@ -4,7 +4,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 It continues the English patch that **Lani27** built and maintained up to version 2.7.6.
 Squid maintains it now.
 
-> **Status:** 2.8.2 is the current release (in testing). Get it from [Releases](../../releases).
+> **Status:** 2.8.3 is the current release (in testing). Get it from [Releases](../../releases).
 
 ---
 
@@ -28,6 +28,37 @@ handed over the full project so it could continue:
 
 Lani27 stepped away after the late-2026 game update undid much of the patch. This release
 picks up from there with their translations included as they were. Thank you, Lani27.
+
+---
+
+## What's new in 2.8.3
+
+A fixes-only release. You can update from the installer you already have (0.3.1).
+
+### More of the game in English
+- **PvP:** Match Data column headers (Result, Score, Kills, Damage, Taken, Healing, Time) and Season Data labels
+  (Current, Highest, Matches, Wins, K/D, Streak and more) are in English.
+- **Leaderboard:** Rank, All Servers and Friends.
+- **Event title pictures:** Historical Hourglass, Savings Rebate and the Covenant screen now show English titles.
+- **Fighting Evil** lobby title, and names fixed after player reports: Sauron (not Solomon), Marker Filter, Groselle's Travels.
+- **Castle:** the Upgrade Requirements popup says "Met" / "Not met".
+- **Shorter, clearer labels:** Go, Solo, Multi and Swap (were Head to, Single Player, Multiplayer, Change one);
+  Connections buttons Exchange, Card Pool and History; the Legendary rarity label.
+- **Consistent terms:** 躺赢 is always "Easy Win(s)" and 秘偶 is always "Marionettes". Timers read "3m 57s" or
+  "7d 23h" instead of "3Minute57Second". More Pathway and Sequence lines match the novel.
+- Corrections now also reach labels the old dictionary had already put on screen in English.
+
+### Text that fits (TextFit)
+- Hand-tuned sizes for the Castle menus and Information card, Railway Tycoon (menus, Trading Zone, route picker),
+  Fun Combat Rank Quest cards, the Fashion Gallery progress line, Savings Rebate, Historical Hourglass, PvP match
+  history, the Skills screen, My Builds, One-Click Assist plans, the shop bottom bar and General Store sidebar, the Family
+  screen, the in-battle skill bar ("One-Click" / "Assist") and the Exploration header ("World of Order" / "Dark Side City").
+- Event pages, Art School, Easy Wins and Ranked Ladder fit themselves automatically.
+- The Tingen Chamber of Commerce NPC line wraps instead of running off the screen.
+
+### Performance
+- The translation and TextFit add-ons do less work while you play. In a test on a training dummy, damage with the
+  patch on was within normal crit variation of the game without it.
 
 ---
 
@@ -194,9 +225,9 @@ patch doesn't know yet, usually right after a big game update.
   Those stay in Chinese.
 - Server announcements aren't translated yet.
 - After a big game update, new or changed text appears in Chinese until it's reviewed and released.
-- **Performance.** The patch translates text (and, with TextFit on, resizes it) live while you play, so expect some slowdown,
-  especially when menus open or a lot of text appears at once. In combat this can mean a small loss in
-  DPS. Use it at your own risk.
+- **Performance.** The patch translates text (and, with TextFit on, resizes it) live while you play, so expect some
+  slowdown when menus open or a lot of text appears at once. Our tests showed no measurable DPS loss, but every PC
+  is different. Use it at your own risk.
 
 ## Help improve the patch
 
