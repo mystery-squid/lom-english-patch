@@ -4,7 +4,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 quests, dialogue, letters, items and skills into English, using the official names from the English translation of
 the novel.
 
-> **Current release:** 2.8.4 · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
+> **Current release:** 2.8.5 · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
 ---
 
@@ -62,24 +62,58 @@ You don't need Lani27's 2.7.6 patch first. If you have it, this installer takes 
 
 ## Use
 
-The installer window shows the installed version, whether the patch is hooked into the game, and whether all files
-are OK.
+The installer window shows the installed version, **your game version** (for example "game version 2018737,
+content update 2356988"), whether the patch is hooked into the game, and whether all files are OK.
 
 - **Update:** when a new release is out, the installer offers **Update to &lt;version&gt;**. Close the game first.
-- **After a game update:** if the game is back in Chinese, open the installer and press **Repair**.
+- **After a game update:** if the game is back in Chinese, or the installer says so, open the installer and press
+  **Repair**.
 - **TextFit:** flip the switch on the Home screen; it applies the next time you start the game.
 - **Uninstall:** press **Uninstall**. It puts the original game files back.
 - **Troubleshooting menu:** `LoTM-English-Patch-Installer.exe --console` opens the text menu.
+- **Administrator rights:** not needed for a normal install (TapTap, Bilibili or official launcher folders). If the
+  game is installed under `C:\Program Files` and the installer says Windows didn't let it change files ("Access is
+  denied"), close the game and launcher, right-click the installer and choose **Run as administrator**.
 
-### Troubleshooting: "doesn't support your copy of the game's startup code"
+### The installer's Repair vs. the launcher's Repair
 
-Nothing was changed and the game still runs in Chinese. Your game's startup code is a version the patch doesn't know
-yet, usually right after a big game update.
+- **Repair in this installer** puts the English patch back: it re-copies patch files that are missing or changed and
+  re-hooks the patch into the game's startup code. It never downloads or fixes game files.
+- **Repair / Verify files in the launcher** (TapTap, Bilibili or official) checks the game's own files and
+  re-downloads damaged ones. This usually removes the patch's hook, so press **Install** or **Repair** in the installer
+  afterwards.
 
-1. Let the launcher finish any download, close the game, and press Install again.
-2. If that doesn't help, run the launcher's **Repair / Verify files**, then run the installer again.
-3. Still failing? Report it (see below) with your launcher, the full error text, and the size in bytes of
-   `C7\Content\Paks\pakchunk0-Windows.pak` (right-click it, Properties).
+Use the launcher's Repair only when the installer tells you to, when the game won't start, or when the launcher can't
+finish an update. A full re-download of the game is almost never needed; try the launcher's Repair first.
+
+**Lani27's old routine is mostly not needed any more.** Early versions of the original patch rebuilt a whole game
+archive, so every game update meant: launcher Repair, log in once so the extra downloads finish, close the game, then
+patch. This patch changes only one small block of that archive (same size, in place) and keeps everything else in its
+own folder, so small in-game updates usually need nothing at all.
+
+**After a big game update** (a new season, a large launcher download):
+
+1. Let the launcher finish.
+2. Start the game once and log in until the server list appears, so the in-game downloads finish. Then close the game.
+3. Open the installer. If it says the hook needs repair (or the game shows Chinese), press **Repair**.
+4. If it says your game is a newer version than the patch supports, nothing was changed and the game still works in
+   Chinese. A launcher Repair won't help: wait for a patch update (the installer's Updates page shows it), and send a
+   bug report if nobody has yet.
+
+### Troubleshooting: "This patch can't hook into your copy of the game"
+
+Nothing was changed and the game still runs in Chinese. The message shows your game version and says which case
+applies:
+
+- **"Your game version is supported, but its startup file has different contents"**: something changed
+  `C7\Content\Paks\pakchunk0-Windows.pak` (an early full-file English patch, another mod, or a damaged download). Close
+  the game, run the launcher's **Repair / Verify files**, then run the installer again.
+- **"Your game is a newer version than this patch release supports"**: normal right after a big game update. Wait for
+  a patch update; a launcher Repair won't help.
+- **"Your game is an older version"**: let the launcher update the game first.
+- **"The game's latest content update changed its startup code"**: a patch update is needed. Send a bug report.
+
+Still stuck? Press **Copy bug report** (on the error or under Help) and paste it into a new issue.
 
 ---
 
@@ -91,7 +125,9 @@ yet, usually right after a big game update.
   the game engine).
 - **PvP Victory/Defeat badges** can switch back to Chinese after changing tabs.
 - **Server announcements** aren't translated yet.
-- **After a big game update**, new or changed text appears in Chinese until it's reviewed and released.
+- **After a big game update**, new or changed text appears in Chinese until it's reviewed and released. If the
+  update changes the game's startup code, the patch can't load at all until a patch update adds support; the
+  installer says so instead of changing anything.
 - **Performance:** the patch works live while you play, so expect a little slowdown when menus open or a lot of text
   appears. Our tests showed no measurable DPS loss, but every PC is different.
 
@@ -107,8 +143,10 @@ Reports are the fastest way to get things fixed. Open an issue on the [Issues](.
 3. **Your patch version** (shown in the installer) and **your launcher** (TapTap, Bilibili or official).
 4. For a wrong translation or name, the **English you'd expect**, if you know it.
 
-Several problems in one report are fine, one screenshot each. For installer errors, also copy the text from the
-installer's **Details** section.
+Several problems in one report are fine, one screenshot each. For installer errors, press **Copy bug report** in
+the installer (under Help, or on the error message) and paste it into the issue. It lists your game version, launcher,
+the state of the game's startup file and the error, without your Windows user name. It is also saved as
+`C7\Saved\LotmEnglishPatch\bug-report.txt`.
 
 ---
 

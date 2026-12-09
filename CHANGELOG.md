@@ -4,6 +4,20 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.8.5 (2026-12-08)
+
+- **Installer 0.3.2:** shows your game version, clearer messages when the patch can't hook into the game (launcher
+  Repair, wait for a patch update, or update the game), a **Copy bug report** button, and help for "Access is denied".
+- **More in English:** Four-Way League (Schedule, Match History, Detailed Data, 1st-4th Place), Wealth on the
+  Character screen, the God-Favored outfit return vote mail, Channel Help channel names, Season S2 items (Season
+  Embark Coin, Season Voyage Gift), bag filter "Gold" (was "Kim"), Decomposition buttons, "Bound Soli x10000",
+  "831 soli", Club Brawl ordinals (32nd), sidebar "Unstuck" (was "Unequip").
+- **Text that fits:** Marionettes One-Click Cultivation and Travel dispatch panel, the "Weekly direct drops left:"
+  tooltip line, Utopia Theater memory fragment names, Combat Statistics (DPS, Total Damage, Damage Dealt, no flicker), Brass Book Challenge
+  cards, Sequence Quest  acting-principle lines, Consignment, Club Brawl home buttons, bag quality filters.
+
+---
+
 ## 2.8.4 (2026-12-04)
 
 A small fixes release. You can update from the installer you already have (0.3.1).
