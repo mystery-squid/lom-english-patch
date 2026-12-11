@@ -4,7 +4,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 quests, dialogue, letters, items and skills into English, using the official names from the English translation of
 the novel.
 
-> **Current release:** 2.8.5 · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
+> **Current release:** 2.8.6 · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
 ---
 
@@ -37,6 +37,8 @@ Thank you, Lani27.
   runs. No game archives are edited for this.
 - **TextFit (optional):** resizes and wraps English text so it fits buttons, cards, tabs and panels, using hand-tuned
   sizes for known problem menus. Off by default; switch it on or off in the installer at any time.
+- **DPS meter (optional):** Lani27's upgraded DPS meter (extra columns, crit rate, party share, fight timer, healing
+  meter, move and resize). On by default; switch it off in the installer to use the game's normal meter.
 - **Built to survive game updates:** fixes live in their own data files, so they can be re-applied and reviewed after
   each game update instead of being lost.
 - **One installer** that installs, updates, repairs and uninstalls, checks for new releases, and only accepts updates

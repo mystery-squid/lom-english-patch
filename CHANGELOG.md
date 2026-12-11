@@ -4,6 +4,17 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.8.6 (2026-12-11)
+
+- **New installer switch, DPS meter (enhanced):** on by default. Turn it off to use the game's normal DPS meter
+  instead of Lani27's upgraded one.
+- **More in English:** bag "New" and "TR" badges, rarity badges stay English while scrolling, "Bound Soli" everywhere.
+- **Text that fits:** Collection menu titles, Connections relationship card titles and "Original Work" ribbon,
+  Marionette skill names on one line and One-Click Cultivation button, Connections attribute rows, Utopia Theater
+  refresh button, Aggregation Mutation Entry Preview and possible-traits line, shop "Holding" count.
+
+---
+
 ## 2.8.5 (2026-12-08)
 
 - **Installer 0.3.2:** shows your game version, clearer messages when the patch can't hook into the game (launcher
@@ -13,8 +24,8 @@ are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by La
   Embark Coin, Season Voyage Gift), bag filter "Gold" (was "Kim"), Decomposition buttons, "Bound Soli x10000",
   "831 soli", Club Brawl ordinals (32nd), sidebar "Unstuck" (was "Unequip").
 - **Text that fits:** Marionettes One-Click Cultivation and Travel dispatch panel, the "Weekly direct drops left:"
-  tooltip line, Utopia Theater memory fragment names, Combat Statistics (DPS, Total Damage, Damage Dealt, no flicker), Brass Book Challenge
-  cards, Sequence Quest  acting-principle lines, Consignment, Club Brawl home buttons, bag quality filters.
+  tooltip line, Utopia Theater memory fragment names, Combat Statistics (DPS, Total Damage, Damage Dealt, no flicker), Brass Book Challenges
+  (cards, "Perfectly Achieved"), shop renamed "General" with its menu fitting, Sequence Quest  acting-principle lines, Consignment, Club Brawl home buttons, bag quality filters.
 
 ---
 
