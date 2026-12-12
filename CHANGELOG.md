@@ -1,5 +1,9 @@
 # Changelog
 
+> ☕ **Enjoying the patch?** Translating a whole MMO takes a lot of AI tokens, and these tokens won't pay for
+> themselves! If you'd like to help keep updates coming, you can [support Squid on Ko-fi](https://ko-fi.com/beegfeesh).
+> Thank you!
+
 All notable changes to the Lord of Mysteries English Patch, newest first. Downloads and short notes for each release
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).

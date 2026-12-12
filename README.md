@@ -1,5 +1,9 @@
 # Lord of Mysteries English Patch (community continuation)
 
+> ☕ **Enjoying the patch?** Translating a whole MMO takes a lot of AI tokens, and these tokens won't pay for
+> themselves! If you'd like to help keep updates coming, you can [support Squid on Ko-fi](https://ko-fi.com/beegfeesh).
+> Thank you!
+
 An unofficial English patch for the Chinese PC version of the *Lord of Mysteries* MMO. It turns the game's menus,
 quests, dialogue, letters, items and skills into English, using the official names from the English translation of
 the novel.
