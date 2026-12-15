@@ -104,7 +104,7 @@ own folder, so small in-game updates usually need nothing at all.
 3. Open the installer. If it says the hook needs repair (or the game shows Chinese), press **Repair**.
 4. If it says your game is a newer version than the patch supports, nothing was changed and the game still works in
    Chinese. A launcher Repair won't help: wait for a patch update (the installer's Updates page shows it), and send a
-   bug report if nobody has yet.
+   bug report if nobody has yet. You can speed this up with the [Hook Finder](#hook-finder-for-newer-game-versions).
 
 ### Troubleshooting: "This patch can't hook into your copy of the game"
 
@@ -114,12 +114,34 @@ applies:
 - **"Your game version is supported, but its startup file has different contents"**: something changed
   `C7\Content\Paks\pakchunk0-Windows.pak` (an early full-file English patch, another mod, or a damaged download). Close
   the game, run the launcher's **Repair / Verify files**, then run the installer again.
-- **"Your game is a newer version than this patch release supports"**: normal right after a big game update. Wait for
-  a patch update; a launcher Repair won't help.
+- **"Your game is a newer version than this patch release supports"**: normal right after a big game update, and also
+  on recent fresh downloads of the game (e.g. game version 2306710), which come with a newer startup file. A launcher
+  Repair won't help. Run the [Hook Finder](#hook-finder-for-newer-game-versions) and send us its files so support can
+  be added, or wait for a patch update.
 - **"Your game is an older version"**: let the launcher update the game first.
 - **"The game's latest content update changed its startup code"**: a patch update is needed. Send a bug report.
 
 Still stuck? Press **Copy bug report** (on the error or under Help) and paste it into a new issue.
+
+### Hook Finder (for newer game versions)
+
+**[Download the Hook Finder](../../releases/tag/hook-finder-v0.5)** · only needed if the installer says your game is
+a newer version than the patch supports.
+
+The patch starts by hooking into a small piece of the game's startup code. When your copy of the game has a version
+of that code we haven't seen yet, the installer can't hook in. The Hook Finder copies that piece (about 5 KB) so we
+can add support for your game version in the next release. It only reads your game files, never changes them, and
+doesn't connect to the internet. The files it makes hold no personal information.
+
+1. Close the game and the launcher.
+2. Download **LoTM-Hook-Finder-0.5.zip** from the link above and unzip it.
+3. Move the unzipped folder into your game folder, next to the `C7` folder (or keep it anywhere and paste your game
+   folder path when it asks).
+4. Double-click **Find-Startup-Code.bat**. When it says `RESULT: DONE`, open a
+   [new issue](../../issues) titled "Hook files for game version NNNNNNN" and attach the **hook-files.zip** it made.
+
+If Windows SmartScreen or your antivirus warns about it, the README inside the zip explains how to check the file and
+allow it (no need to turn your antivirus off).
 
 ---
 
