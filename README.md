@@ -125,7 +125,7 @@ Still stuck? Press **Copy bug report** (on the error or under Help) and paste it
 
 ### Hook Finder (for newer game versions)
 
-**[Download the Hook Finder](../../releases/tag/hook-finder-v0.5)** · only needed if the installer says your game is
+**[Download the Hook Finder](../../releases/tag/hook-finder-v0.6)** · only needed if the installer says your game is
 a newer version than the patch supports.
 
 The patch starts by hooking into a small piece of the game's startup code. When your copy of the game has a version
@@ -134,7 +134,7 @@ can add support for your game version in the next release. It only reads your ga
 doesn't connect to the internet. The files it makes hold no personal information.
 
 1. Close the game and the launcher.
-2. Download **LoTM-Hook-Finder-0.5.zip** from the link above and unzip it.
+2. Download **LoTM-Hook-Finder-0.6.zip** from the link above and unzip it.
 3. Move the unzipped folder into your game folder, next to the `C7` folder (or keep it anywhere and paste your game
    folder path when it asks).
 4. Double-click **Find-Startup-Code.bat**. When it says `RESULT: DONE`, open a
