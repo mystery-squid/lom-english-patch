@@ -8,6 +8,18 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.0 (2026-12-17) — Backlund
+
+- **Works on the Backlund update** (game version 2378509). The updated game needs the startup file in compiled form;
+  without it the game shows a black screen. Use 2.9.0 (not the 2.8.6 files) to install or Repair.
+- **More in English:** new Connections Amon and Bernadette (chats, stories, skills), Amon's invitation, Backlund
+  exploration (Travel Together / World Tour, Shadow-Stealing Camera, Gunfire Time Trial, photo spots, talents), Dark
+  City menus, new achievements, Worm of Star: Yin, and all fixes collected since 2.8.6.
+- **Early release:** in-game testing is still in progress. About 21,000 new Backlund lines are still in Chinese and
+  come in later updates; text that doesn't fit in the new menus is still being fixed.
+
+---
+
 ## 2.8.6 (2026-12-11)
 
 - **New installer switch, DPS meter (enhanced):** on by default. Turn it off to use the game's normal DPS meter
@@ -157,7 +169,7 @@ A fixes-only release. You can update from the installer you already have (0.3.1)
   - text the game builds from pieces, such as names joined from parts, rich text and labels in brackets;
   - lines where only a number changed, reusing the existing translation;
   - signs and boards in the 3D world.
-- **A full check for untranslated text.** We extracted every Chinese line the current game uses,
+- **A full check for untranslated text.** I extracted every Chinese line the current game uses,
   about 156,000 strings from text tables plus 207,000 from the game's dialogue and data tables, and
   checked each one against the dictionary. More than 99.8% already had English. The few hundred lines
   without it are being translated and reviewed.
