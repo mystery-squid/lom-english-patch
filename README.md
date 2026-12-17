@@ -8,7 +8,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 quests, dialogue, letters, items and skills into English, using the official names from the English translation of
 the novel.
 
-> **Current release:** 2.8.6 · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
+> **Current release:** 2.9.0 (Backlund; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
 ---
 
@@ -116,7 +116,7 @@ applies:
   the game, run the launcher's **Repair / Verify files**, then run the installer again.
 - **"Your game is a newer version than this patch release supports"**: normal right after a big game update, and also
   on recent fresh downloads of the game (e.g. game version 2306710), which come with a newer startup file. A launcher
-  Repair won't help. Run the [Hook Finder](#hook-finder-for-newer-game-versions) and send us its files so support can
+  Repair won't help. Run the [Hook Finder](#hook-finder-for-newer-game-versions) and send me its files so support can
   be added, or wait for a patch update.
 - **"Your game is an older version"**: let the launcher update the game first.
 - **"The game's latest content update changed its startup code"**: a patch update is needed. Send a bug report.
@@ -129,7 +129,7 @@ Still stuck? Press **Copy bug report** (on the error or under Help) and paste it
 a newer version than the patch supports.
 
 The patch starts by hooking into a small piece of the game's startup code. When your copy of the game has a version
-of that code we haven't seen yet, the installer can't hook in. The Hook Finder copies that piece (about 5 KB) so we
+of that code I haven't seen yet, the installer can't hook in. The Hook Finder copies that piece (about 5 KB) so I
 can add support for your game version in the next release. It only reads your game files, never changes them, and
 doesn't connect to the internet. The files it makes hold no personal information.
 
@@ -149,15 +149,22 @@ allow it (no need to turn your antivirus off).
 
 - **Text that still doesn't fit:** TextFit is tuned menu by menu, and new fixes arrive each release. Text can still
   run off the screen in windowed mode.
+- **Some menus need to be opened twice for text to fit:** the first time you open certain menus in a session, the
+  English text may not be resized yet and can spill out of its box. Close the menu and open it again and the text will
+  fit. You only need to do this once per game session: after that, the menu stays fixed until you restart the game.
+  One example is the **Shop** menu on the bottom bar.
 - **Pictures with Chinese lettering:** some still have no English version, such as the critical-hit popup (drawn by
   the game engine).
 - **PvP Victory/Defeat badges** can switch back to Chinese after changing tabs.
 - **Server announcements** aren't translated yet.
+- **Backlund (2.9.0):** about 21,000 new lines are still in Chinese and some new menus don't fit yet. They come in
+  the next updates. If the game shows a **black screen** after the Backlund update, install or Repair with 2.9.0 (the
+  2.8.6 files bring the black screen back).
 - **After a big game update**, new or changed text appears in Chinese until it's reviewed and released. If the
   update changes the game's startup code, the patch can't load at all until a patch update adds support; the
   installer says so instead of changing anything.
 - **Performance:** the patch works live while you play, so expect a little slowdown when menus open or a lot of text
-  appears. Our tests showed no measurable DPS loss, but every PC is different.
+  appears. My tests showed no measurable DPS loss, but every PC is different.
 
 ---
 
