@@ -8,7 +8,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 quests, dialogue, letters, items and skills into English, using the official names from the English translation of
 the novel.
 
-> **Current release:** 2.9.2 (Backlund wave 3; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
+> **Current release:** 2.9.3 (Backlund + game version 2423112; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
 ---
 
@@ -158,7 +158,7 @@ allow it (no need to turn your antivirus off).
 - **PvP Victory/Defeat badges** can switch back to Chinese after changing tabs.
 - **Server announcements** aren't translated yet.
 - **Backlund (2.9.2):** nearly all new lines are in English now, as first drafts; some new menus don't fit yet.
-  Newer full downloads (game version 2423112) aren't supported yet: the installer says so instead of installing. If the game shows a **black screen** after the Backlund update, install or Repair with 2.9.0 or later (the
+  Newer full downloads (game version 2423112) are supported from 2.9.3 on. If the game shows a **black screen** after the Backlund update, install or Repair with 2.9.0 or later (the
   2.8.6 files bring the black screen back).
 - **After a big game update**, new or changed text appears in Chinese until it's reviewed and released. If the
   update changes the game's startup code, the patch can't load at all until a patch update adds support; the
