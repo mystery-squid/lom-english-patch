@@ -8,6 +8,15 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.3 (2026-12-18) — game version 2423112
+
+- **Works on game version 2423112** (the newer full download some Bilibili and other installs have). Its startup
+  code is identical to the version I test on.
+- **Installer 0.3.4:** the version check no longer blocks updates where the patch is already installed and running
+  on that game version. It still stops fresh installs on game versions I haven't checked.
+
+---
+
 ## 2.9.2 (2026-12-17) — Backlund, wave 3
 
 - **Almost all of Backlund in English (first drafts):** the remaining ~18,000 lines, including item, buff and skill
