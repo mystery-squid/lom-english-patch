@@ -8,6 +8,15 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.4 (2026-12-18) — 2423112 loading fix
+
+- **Fixes the patch not loading on some game version 2423112 installs** (game stayed in Chinese, e.g. Bilibili).
+  Installer 0.3.6 hooks both copies of the game's startup code; uninstall restores both.
+- **Installer 0.3.6:** progress bar while downloading; a stuck download stops after 90 seconds with advice to download
+  the zip yourself. This release needs installer 0.3.6.
+
+---
+
 ## 2.9.3 (2026-12-18) — game version 2423112
 
 - **Works on game version 2423112** (the newer full download some Bilibili and other installs have). Its startup
