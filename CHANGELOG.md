@@ -8,6 +8,29 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.2 (2026-12-17) — Backlund, wave 3
+
+- **Almost all of Backlund in English (first drafts):** the remaining ~18,000 lines, including item, buff and skill
+  descriptions, NPC names and chatter, Fool's Gambit pieces and gear, Utopia Theater Hell/Abyss modes and memory
+  fragments, Guide Assistant answers, Road to Growth, map streets and letters. Story lines that the update reworded
+  now have matching English.
+- **Installer 0.3.3:** refuses game versions the patch hasn't been tested on (instead of a black screen) and tells
+  you so. This release needs installer 0.3.3.
+- **Testing in progress:** expect odd wording and some text that doesn't fit yet.
+
+---
+
+## 2.9.1 (2026-12-17) — Backlund, wave 2
+
+- **About 8,000 more Backlund lines in English (first drafts):** main story, Klein's story and the new Backlund
+  story dialogue (including the Poorhouse Director's lines in Story Review), the new Mentorship system and its NPC
+  Azik, Resource Shop and Mentor Shop, new gear and affixes, Sinful Backlund and Dark City names, event and mode
+  rules, quest names and steps, reminders, pop-up messages, minigame lines and the first NPC chatter.
+- **Testing in progress:** about 18,000 lines (mostly item, buff and skill descriptions, NPC names and background
+  chatter) are still in Chinese and come in later updates.
+
+---
+
 ## 2.9.0 (2026-12-17) — Backlund
 
 - **Works on the Backlund update** (game version 2378509). The updated game needs the startup file in compiled form;
