@@ -8,6 +8,20 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.5 (2026-12-22) — chat translation is back
+
+- **Lani's chat window works again (optional, off by default):** click [Translate] on Chinese messages, turn your
+  English into Chinese with To CN or by starting a message with !, and see the cross-server and Common chat in General.
+  Pick MyMemory (Free) in the chat box's ☰ menu first; the translate buttons are off until you do.
+  **Use it at your own risk:** it switches off the game's chat word filter and swaps some English letters for look-alike
+  letters in what you send, which could get your account flagged. The installer shows this next to the switch.
+- **Trade War:** the screens fit their boxes (TextFit on), and the message after you sell goods is in English.
+- **Potion Formula:** ingredient rows, description and Get Guidance rows fit (TextFit on).
+- **Gear ratings:** "PvE Rating" / "PvP Rating" everywhere.
+- **Jumbled Fairy Tales:** the new dungeon's description is translated, and its stage name fits (TextFit on).
+
+---
+
 ## 2.9.4 (2026-12-18) — 2423112 loading fix
 
 - **Fixes the patch not loading on some game version 2423112 installs** (game stayed in Chinese, e.g. Bilibili).
