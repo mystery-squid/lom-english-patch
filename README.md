@@ -8,7 +8,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 quests, dialogue, letters, items and skills into English, using the official names from the English translation of
 the novel.
 
-> **Current release:** 2.9.4 (Backlund + game version 2423112; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
+> **Current release:** 2.9.5 (Backlund, chat translation; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
 ---
 
@@ -43,6 +43,9 @@ Thank you, Lani27.
   sizes for known problem menus. Off by default; switch it on or off in the installer at any time.
 - **DPS meter (optional):** Lani27's upgraded DPS meter (extra columns, crit rate, party share, fight timer, healing
   meter, move and resize). On by default; switch it off in the installer to use the game's normal meter.
+- **Chat window with translation (optional, at your own risk):** Lani27's chat box. Click [Translate] on Chinese
+  messages, or send your English in Chinese with the To CN button or by starting a message with `!`. Off by default,
+  because it switches off the game's chat word filter; see [Chat window](#chat-window-at-your-own-risk).
 - **Built to survive game updates:** fixes live in their own data files, so they can be re-applied and reviewed after
   each game update instead of being lost.
 - **One installer** that installs, updates, repairs and uninstalls, checks for new releases, and only accepts updates
@@ -80,6 +83,22 @@ content update 2356988"), whether the patch is hooked into the game, and whether
 - **Administrator rights:** not needed for a normal install (TapTap, Bilibili or official launcher folders). If the
   game is installed under `C:\Program Files` and the installer says Windows didn't let it change files ("Access is
   denied"), close the game and launcher, right-click the installer and choose **Run as administrator**.
+
+### Chat window (at your own risk)
+
+The switch **Lani's chat window + translation** in the installer replaces the game's small chat box with Lani27's, which
+can translate chat in both directions. Before you turn it on, know that:
+
+- **It switches off the game's chat word filter,** and swaps some English letters for look-alike letters in what you
+  send, so that plain English gets through. The game's checks exist for a reason, and getting around them could get your
+  account flagged.
+- **Text you translate is sent to an online service** (the free MyMemory service, or Google Gemini if you add your own
+  key). Don't translate anything private.
+
+**To start translating:** in game, press the **☰** button at the end of the chat tabs and choose **MyMemory (Free)** next
+to "Translate:" (or Gemini). The translate buttons only appear after you pick one.
+
+It's off by default, and you can switch it off again at any time. Either change applies the next time you start the game.
 
 ### The installer's Repair vs. the launcher's Repair
 
