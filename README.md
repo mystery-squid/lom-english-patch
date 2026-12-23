@@ -8,7 +8,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 quests, dialogue, letters, items and skills into English, using the official names from the English translation of
 the novel.
 
-> **Current release:** 2.9.5 (Backlund, chat translation; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
+> **Current release:** 2.9.6 (Backlund, pathway switch fix; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
 ---
 
