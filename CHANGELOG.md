@@ -8,6 +8,43 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.6 (2026-12-23) — pathway switch fix
+
+- **Switching pathways:** the sentence you type to confirm is in Chinese again, for every pathway combination. The
+  English version was too long for the text box, so it was cut off and could never match. Press Fill In All to put in
+  the whole sentence.
+  - **Sentence to type** (swap in the two pathway names, no quotation marks or period at the end):
+    ```text
+    我已知悉途径转换将带有一定失控的风险，自愿舍弃[current]途径的晋升之路，踏上[new]的神之途径，并承担这一选择带来的所有后果
+    ```
+    Meaning: "I understand that pathway conversion carries some risk of losing control. I voluntarily give up advancing
+    on the [current] pathway, step onto the divine pathway of [new], and accept all the consequences of this choice."
+  - **Shorter sentence,** if the switch also changes your character's gender (right now only with the Assassin pathway):
+    ```text
+    我已知晓途径转换风险，自愿舍弃[current]途径，确认转为[new]途径
+    ```
+    Meaning: "I understand the risks of pathway conversion. I voluntarily give up the [current] pathway and confirm
+    converting to the [new] pathway."
+  - **Pathway names:** Seer 占卜家, Apprentice 学徒, Spectator 观众, Bard 歌颂者, Warrior 战士, Mystery Pryer 窥秘人, Assassin 刺客.
+  - Every combination is ready to copy in the [2.9.6 release notes](../../releases/tag/v2.9.6).
+- **Installer 0.3.7:** if older patch zips are in the same folder as the installer, it now always installs the newest
+  one. Before, it could reinstall the older version and keep showing the old version number.
+- **Trade War:** the main menu, Loen Commercial News and "Accept Commission" fit (TextFit on).
+- **Aggregation:** shorter wording in the Batch aggregation window; "Mutation Aggregation" and "Aggregation
+  proficiency" are the same size, and the 1-Click Aggregation window fits (TextFit on). The Batch aggregation window
+  counts "affixes" instead of "strips".
+- **Fool's Gambit and Utopia Theater:** buttons, the round income popup and the small lines under the buttons fit
+  (TextFit on).
+- **Matchmaking messages** show the mode name in English.
+- **Advancement Changes:** every line is one size and none is cut off (TextFit on).
+- **Clubs, dungeons and menus:** club battle titles, Club Joint Crusade, dungeon names, the Style menu, Mentorship tags,
+  Ranked Ladder and "Roaming" in Travel Tracks are sized to fit (TextFit on).
+- **Wording:** "One-Click" is "1-Click" in most menus, "Not Enabled" is "Inactive", and the top Ranked Ladder rank is "Conqueror
+  Emperor" everywhere. The Final Hunt and Battle for the Throne of God modes are in English.
+- **One-character club tags** are no longer translated.
+
+---
+
 ## 2.9.5 (2026-12-22) — chat translation is back
 
 - **Lani's chat window works again (optional, off by default):** click [Translate] on Chinese messages, turn your
