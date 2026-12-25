@@ -8,6 +8,34 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.7 (2026-12-25) — opening movie subtitles, text fit
+
+- **Opening movie:** English subtitles in the bottom black bar of the movie that plays when you make a new character.
+- **New Year Delivery:** the title picture, place names, Challenge Rewards and Event Shop are in English.
+- **Make Connections:** the banner titles "The Hour of Stolen Fate" and "Mystic History" are in English.
+- **Friend Chat Settings:** the options are translated and fit their rows.
+- **Codex of Redemption, Photography and Secret Bond:** text fits and no longer overlaps (sizes need TextFit on).
+- **Arcane Offering:** the last two Chinese labels are in English, and the tabs and buttons fit (sizes need TextFit on).
+- **Fool's Gambit:** the text on the equipment cards fits, all at one size (needs TextFit on).
+- **Team Dungeon, Cathedral Commission skill details, Spirit World Summon, Hidden Space and Sinful Backlund:** text fits and
+  no longer overlaps (needs TextFit on).
+- **Skill bar:** long skill names are on two lines (needs TextFit on).
+- **Leaderboard, Beyonder Rating, Talent and the "Timed" item tag:** text fits at even sizes (needs TextFit on).
+- **Dungeon screens:** the buttons on the left fit at one size, and each dungeon has one name (sizes need TextFit on).
+- **Flickering text:** labels no longer switch between an old and a new size or wording (needs TextFit on).
+- **Extra Reward window and Ranked Ladder:** tabs, rank names and badges fit (sizes need TextFit on).
+- **Bag tabs:** "Mystical Item" and "Beyonder Material" are capitalized.
+- **Leaderboard lists:** "Big Spenders" and "Top Tippers" are the new names for "Spend Like Water" and "Tips".
+- **Dismantling gear and character stats:** shorter wording that fits, at even sizes (sizes need TextFit on).
+- **Pathway Conversion:** the yellow buttons have the right size as soon as the menu opens (needs TextFit on).
+- **Gear blessings:** the descriptions are in English (already in 2.9.6).
+- **Pathway Conversion:** shorter tab names and smaller button text, so nothing overlaps, and sentences no longer break in
+  the middle (already in 2.9.6; sizes need TextFit on).
+- **Trade Wars:** the "Double" reward tag now says "2x", so it fits in its box (already in 2.9.6).
+- **Wording:** "1-Click" is now used in the Skills menu too (already in 2.9.6).
+
+---
+
 ## 2.9.6 (2026-12-23) — pathway switch fix
 
 - **Switching pathways:** the sentence you type to confirm is in Chinese again, for every pathway combination. The
