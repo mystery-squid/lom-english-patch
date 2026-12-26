@@ -8,7 +8,7 @@ An unofficial English patch for the Chinese PC version of the *Lord of Mysteries
 quests, dialogue, letters, items and skills into English, with names and terms matched to the official English
 translation of the novel, and menus adjusted by hand so the English fits.
 
-> **Current release:** 2.9.7 (Backlund, opening movie subtitles, text fit; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
+> **Current release:** 2.9.8 (crash fix for TextFit; Backlund testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
 **On this page:** [What the patch does](#what-the-patch-does) · [Send me screenshots](#send-me-screenshots) ·
 [Install](#install) · [Use](#use) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues-and-work-in-progress) ·
@@ -176,11 +176,29 @@ Small in-game updates usually need nothing at all.
 Use the launcher's Repair only when the installer tells you to, when the game won't start, or when the launcher can't
 finish an update. A full re-download of the game is almost never needed.
 
+### The game crashes while you play
+
+Version 2.9.7 could crash after about 40 to 60 minutes with TextFit on, so update to the
+[latest release](../../releases/latest) first. If it still crashes:
+
+1. **Turn TextFit off:** close the game, open the installer, click the **TextFit** switch on the Home page so it's off, and wait
+   for "Done". The game stays in English, but some text won't fit its boxes.
+2. **Tell me about it:** [open an issue](../../issues) with
+   - the text from **Copy bug report** (on the installer's Help page),
+   - roughly how long you had been playing, what you were doing, and whether TextFit was on when it crashed,
+   - the crash lines from the game's log. The logs are in `C7\Saved\Logs`: `C7.log` is the latest session, and older ones are named
+     `C7-backup-<date>.log`. Open the one from the crash in Notepad, search for `Fatal error`, and copy that line and the few
+     lines below it.
+
+**Please don't post the whole log or the other files in that folder.** They can contain account details, other players' chat and a list of
+the programs running on your PC.
+
 ### Black screen, or the game is still in Chinese
 
 Update to the [latest release](../../releases/latest) with the latest installer, then press **Repair**. Versions before
 2.9.0 cause a black screen on the Backlund version of the game. If it still happens, press **Uninstall** to get back to
-the normal game and open an issue with the **Copy bug report** text and your `C7\Saved\Logs\C7.log`.
+the normal game and open an issue with the **Copy bug report** text. Please don't post your whole game log: it can contain
+account details and other players' chat.
 
 ### "This patch can't hook into your copy of the game"
 
