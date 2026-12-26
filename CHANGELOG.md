@@ -8,6 +8,16 @@ All notable changes to the Lord of Mysteries English Patch, newest first. Downlo
 are on the [Releases](../../releases) page. Versions up to 2.7.6 were made by Lani27; see their
 [original project](https://github.com/Lani27/lord-of-mysteries-english-patch).
 
+## 2.9.8 (2026-12-26) — crash fix
+
+- **Crash after about 40 to 60 minutes of play with TextFit on:** 2.9.7 kept closed menus in memory until the game hit its
+  limit. TextFit now lets go of them. If you use 2.9.7 with TextFit on, please update.
+- **New Year Delivery:** the English title picture, which was missing from the 2.9.7 download by mistake, is now included.
+- **If the game still crashes:** turn TextFit off in the installer and send me the crash lines. The steps are in the
+  [README](README.md#the-game-crashes-while-you-play).
+
+---
+
 ## 2.9.7 (2026-12-25) — opening movie subtitles, text fit
 
 - **Opening movie:** English subtitles in the bottom black bar of the movie that plays when you make a new character.
