@@ -4,54 +4,106 @@
 > themselves! If you'd like to help keep updates coming, you can [support Squid on Ko-fi](https://ko-fi.com/beegfeesh).
 > Thank you!
 
-An unofficial English patch for the Chinese PC version of the *Lord of Mysteries* MMO. It turns the game's menus,
-quests, dialogue, letters, items and skills into English, using the official names from the English translation of
-the novel.
+An unofficial English patch for the Chinese PC version of the *Lord of Mysteries* MMO. It puts the game's menus,
+quests, dialogue, letters, items and skills into English, with names and terms matched to the official English
+translation of the novel, and menus adjusted by hand so the English fits.
 
 > **Current release:** 2.9.7 (Backlund, opening movie subtitles, text fit; testing in progress) · [Download](../../releases/latest) · [Changelog](CHANGELOG.md) · [Report a bug](../../issues)
 
----
-
-## History and credits
-
-This patch continues the work of **Lani27**, who built and maintained the
-[original English patch](https://github.com/Lani27/lord-of-mysteries-english-patch) up to version 2.7.6. A large
-game update in late 2026 broke much of it (dialogue, letters and many menus went back to Chinese). Lani27 stepped
-away and handed the project over so it could continue. Squid maintains it from 2.8.0 on.
-
-Almost everything here still rests on Lani27's work:
-- **Source code:** the original patcher, the mod loader that lets the game load English text at startup, the Lua
-  runtime fixes (menus, settings, chat, server schedule, DLSS menu unlock), the Lord of Mysteries Combat Meter (DPS
-  meter), and the authoring and build tools.
-- **Translations:** about 149,000 Chinese-to-English lines covering quests, items, skills, menus and dialogue, plus
-  their glossary of terms.
-- **Images:** English versions of pictures with Chinese lettering (rarity badges, dice and match results,
-  achievements, HUD labels and more).
-
-Thank you, Lani27.
+**On this page:** [What the patch does](#what-the-patch-does) · [Send me screenshots](#send-me-screenshots) ·
+[Install](#install) · [Use](#use) · [Troubleshooting](#troubleshooting) · [Known issues](#known-issues-and-work-in-progress) ·
+[Credits](#history-and-credits)
 
 ---
 
-## Key features
+## What the patch does
 
-- **Dialogue, letters and the review log in English** again after the game moved them to a new system.
-- **Novel terminology:** names, places, organizations, Pathways and Sequences follow the official English novel
-  (for example Feysac, Machinery Hivemind, Royale, Sealed Artifacts).
-- **English pictures:** many labels that the game draws as images show English artwork, swapped in while the game
-  runs. No game archives are edited for this.
-- **TextFit (optional):** resizes and wraps English text so it fits buttons, cards, tabs and panels, using hand-tuned
-  sizes for known problem menus. Off by default; switch it on or off in the installer at any time.
-- **DPS meter (optional):** Lani27's upgraded DPS meter (extra columns, crit rate, party share, fight timer, healing
-  meter, move and resize). On by default; switch it off in the installer to use the game's normal meter.
-- **Chat window with translation (optional, at your own risk):** Lani27's chat box. Click [Translate] on Chinese
-  messages, or send your English in Chinese with the To CN button or by starting a message with `!`. Off by default,
-  because it switches off the game's chat word filter; see [Chat window](#chat-window-at-your-own-risk).
-- **Built to survive game updates:** fixes live in their own data files, so they can be re-applied and reviewed after
-  each game update instead of being lost.
-- **One installer** that installs, updates, repairs and uninstalls, checks for new releases, and only accepts updates
-  signed by the maintainer.
+### Names and terms that match the novel
 
-See the [Changelog](CHANGELOG.md) for everything that changed in each release.
+The older translation often had several English names for the same person, place or Sequence. I've been going through
+them and settling on one name each, using the official English novel wherever it has one, then correcting the lines
+that used something else.
+
+- **Honorific names:** the prayers and titles of gods and angels now follow the official English wording.
+- **Pathways and Sequences:** checked against the novel, so different Sequences no longer share a name or appear under
+  the wrong Pathway.
+- **People, places, organizations and Sealed Artifacts:** one spelling each, across quests, items and menus.
+
+| | Before | Now |
+| --- | --- | --- |
+| Honorific name | Blessed be the Celestial Venerable of Heaven and Earth... | The Celestial Worthy of Heaven and Earth for Blessings... |
+| Honorific name | The unique red moon... | The one and only Crimson Moon... |
+| Honorific name | The Witch who wields chaos | The Demoness wielding Chaos |
+| Pathway | Justiciar (for the Black Emperor) | Black Emperor |
+| Pathway | Thief | Marauder |
+| Sequence | Necromancy Mentor | Spirit Guide |
+| Organization | Mechanical Heart | Machinery Hivemind |
+| Country | Gofsiac / Futhark | Feysac |
+| Person | Luo Yao | Royale |
+| Sealed Artifact | Kindling / Fire Seed | Tinder |
+| Currency | Soule / Sol | soli |
+
+### Menus that look right in English
+
+English takes up much more room than Chinese, so translated text spills out of buttons, overlaps or gets cut off. No
+automatic setting fixes that well, so I adjust it **by hand, menu by menu**: I look at the screen in game, choose the
+text size and line breaks, shorten the wording where a box is too small, and check it again.
+
+- **Hundreds of labels tuned so far,** including the skill bar, Talents, Leaderboard, Ranked Ladder, dungeon screens,
+  Trade War, Pathway Conversion, Fool's Gambit, Arcane Offering and the Castle.
+- **Consistent sizes:** labels in the same menu share one size where possible, and text wraps before it shrinks.
+- **Shorter, clearer wording:** for example "1-Click", "Timed" and "Rec. Rating".
+- **English pictures:** many labels that the game draws as images show English artwork, including rarity badges, dice
+  results and event titles.
+
+The sizes and line breaks come from **TextFit**, which is **off by default**. Turn it on in the installer if you want
+menus to look the way I've tuned them.
+
+### Nearly the whole game in English, including Backlund
+
+- **Backlund (Season 2.0):** about 26,000 new lines, covering the story, items, skills, NPCs and new modes. It's in good
+  shape overall, and I keep checking and polishing it in game as more of the content unlocks.
+- **Dialogue, letters and the review log** are in English again, after an earlier game update moved them to a new system.
+- **Opening movie:** English subtitles when you make a new character.
+
+### Optional extras
+
+You can switch each of these on or off in the installer at any time.
+
+- **TextFit** (off by default): the menu sizes and line breaks described above.
+- **DPS meter** (on by default): Lani27's upgraded meter, with extra columns, crit rate, party share, a fight timer and a
+  healing meter. Switch it off to use the game's normal meter.
+- **Chat window with translation** (off by default, **at your own risk**): Lani27's chat box, which translates chat in
+  both directions. Read [Chat window](#chat-window-at-your-own-risk) before you turn it on.
+
+---
+
+## Send me screenshots
+
+**Player screenshots are the fastest way to get something translated or fixed.** I'm one person, and I can usually only
+fix text that I can see:
+
+- **A lot of text has to be found by playing.** Some lines, such as what NPCs say while you walk with them, only show up
+  while that moment is happening in game. I can't always look them up beforehand.
+- **I can't get to everything.** Most quests can't be replayed, events end, and I don't have the time or the means to
+  play every Pathway, mode and dungeon myself.
+- **Text that doesn't fit has to be seen.** I need to see the menu to choose the right size.
+
+If you spot Chinese text, a wrong name, or words that overlap or get cut off, please
+[open an issue](../../issues) with:
+
+1. **A screenshot** of the whole game window, with the text easy to read. For story lines, take it before you click on,
+   because you may not be able to see the line again.
+2. **Where it is:** the menu, quest or dungeon, and how you got there (for example "Club > Arcane Offering").
+3. **Your patch version** (shown in the installer), **your launcher** (TapTap, Bilibili or official) and whether
+   **TextFit** is on.
+4. For a wrong translation or name, **the English you'd expect**, if you know it.
+
+You can put several problems in one issue. Cover your character name or chat if you don't want them public.
+
+**For installer errors,** press **Copy bug report** in the installer (under Help, or on the error message) and paste it
+into the issue. It lists your game version, launcher, the state of the game's startup file and the error, without your
+Windows user name. It is also saved as `C7\Saved\LotmEnglishPatch\bug-report.txt`.
 
 ---
 
@@ -63,26 +115,22 @@ See the [Changelog](CHANGELOG.md) for everything that changed in each release.
 2. Close the game. The launcher can stay open.
 3. Run the installer. If Windows shows "Windows protected your PC", click **More info → Run anyway**. Fan tools
    aren't code-signed, so Windows shows this for them.
-4. Check that the game folder at the top is right (or press **Find automatically** / **Browse…**), choose whether
-   **TextFit** is on, and press **Install English patch**.
+4. Check that the game folder at the top is right (or press **Find automatically** / **Browse…**), choose your switches
+   (such as **TextFit**), and press **Install English patch**.
 
-You don't need Lani27's 2.7.6 patch first. If you have it, this installer takes over that install; don't run the old
-2.7.6 patcher afterwards. Works with TapTap, Bilibili and the official launcher.
+It works with TapTap, Bilibili and the official launcher. You don't need Lani27's 2.7.6 patch first. If you have it, this
+installer takes over that install; don't run the old 2.7.6 patcher afterwards.
 
 ## Use
 
-The installer window shows the installed version, **your game version** (for example "game version 2018737,
-content update 2356988"), whether the patch is hooked into the game, and whether all files are OK.
+The installer window shows the installed version, your game version, whether the patch is hooked into the game, and
+whether all files are OK.
 
-- **Update:** when a new release is out, the installer offers **Update to &lt;version&gt;**. Close the game first.
-- **After a game update:** if the game is back in Chinese, or the installer says so, open the installer and press
-  **Repair**.
-- **TextFit:** flip the switch on the Home screen; it applies the next time you start the game.
+- **Update:** when a new release is out, the installer offers **Update to &lt;version&gt;**. Close the game first. It only
+  accepts updates signed by me.
+- **After a game update:** if the game is back in Chinese, or the installer says so, press **Repair**.
+- **Switches:** changes apply the next time you start the game.
 - **Uninstall:** press **Uninstall**. It puts the original game files back.
-- **Troubleshooting menu:** `LoTM-English-Patch-Installer.exe --console` opens the text menu.
-- **Administrator rights:** not needed for a normal install (TapTap, Bilibili or official launcher folders). If the
-  game is installed under `C:\Program Files` and the installer says Windows didn't let it change files ("Access is
-  denied"), close the game and launcher, right-click the installer and choose **Run as administrator**.
 
 ### Chat window (at your own risk)
 
@@ -100,6 +148,23 @@ to "Translate:" (or Gemini). The translate buttons only appear after you pick on
 
 It's off by default, and you can switch it off again at any time. Either change applies the next time you start the game.
 
+---
+
+## Troubleshooting
+
+### After a big game update
+
+New or changed text appears in Chinese until I've translated and released it. If the patch stops loading:
+
+1. Let the launcher finish.
+2. Start the game once and log in until the server list appears, so the in-game downloads finish. Then close the game.
+3. Open the installer. If it says the hook needs repair (or the game shows Chinese), press **Repair**.
+4. If it says your game is a newer version than the patch supports, nothing was changed and the game still works in
+   Chinese. A launcher Repair won't help: wait for a patch update (the installer's Updates page shows it), and send a
+   bug report if nobody has yet. You can speed this up with the [Hook Finder](#hook-finder-for-newer-game-versions).
+
+Small in-game updates usually need nothing at all.
+
 ### The installer's Repair vs. the launcher's Repair
 
 - **Repair in this installer** puts the English patch back: it re-copies patch files that are missing or changed and
@@ -109,23 +174,15 @@ It's off by default, and you can switch it off again at any time. Either change 
   afterwards.
 
 Use the launcher's Repair only when the installer tells you to, when the game won't start, or when the launcher can't
-finish an update. A full re-download of the game is almost never needed; try the launcher's Repair first.
+finish an update. A full re-download of the game is almost never needed.
 
-**Lani27's old routine is mostly not needed any more.** Early versions of the original patch rebuilt a whole game
-archive, so every game update meant: launcher Repair, log in once so the extra downloads finish, close the game, then
-patch. This patch changes only one small block of that archive (same size, in place) and keeps everything else in its
-own folder, so small in-game updates usually need nothing at all.
+### Black screen, or the game is still in Chinese
 
-**After a big game update** (a new season, a large launcher download):
+Update to the [latest release](../../releases/latest) with the latest installer, then press **Repair**. Versions before
+2.9.0 cause a black screen on the Backlund version of the game. If it still happens, press **Uninstall** to get back to
+the normal game and open an issue with the **Copy bug report** text and your `C7\Saved\Logs\C7.log`.
 
-1. Let the launcher finish.
-2. Start the game once and log in until the server list appears, so the in-game downloads finish. Then close the game.
-3. Open the installer. If it says the hook needs repair (or the game shows Chinese), press **Repair**.
-4. If it says your game is a newer version than the patch supports, nothing was changed and the game still works in
-   Chinese. A launcher Repair won't help: wait for a patch update (the installer's Updates page shows it), and send a
-   bug report if nobody has yet. You can speed this up with the [Hook Finder](#hook-finder-for-newer-game-versions).
-
-### Troubleshooting: "This patch can't hook into your copy of the game"
+### "This patch can't hook into your copy of the game"
 
 Nothing was changed and the game still runs in Chinese. The message shows your game version and says which case
 applies:
@@ -133,14 +190,20 @@ applies:
 - **"Your game version is supported, but its startup file has different contents"**: something changed
   `C7\Content\Paks\pakchunk0-Windows.pak` (an early full-file English patch, another mod, or a damaged download). Close
   the game, run the launcher's **Repair / Verify files**, then run the installer again.
-- **"Your game is a newer version than this patch release supports"**: normal right after a big game update, and also
-  on recent fresh downloads of the game (e.g. game version 2306710), which come with a newer startup file. A launcher
-  Repair won't help. Run the [Hook Finder](#hook-finder-for-newer-game-versions) and send me its files so support can
-  be added, or wait for a patch update.
+- **"Your game is a newer version than this patch release supports"**: normal right after a big game update, and
+  sometimes on a fresh download of the game. A launcher Repair won't help. Run the
+  [Hook Finder](#hook-finder-for-newer-game-versions) and send me its files so I can add support, or wait for a patch
+  update.
 - **"Your game is an older version"**: let the launcher update the game first.
 - **"The game's latest content update changed its startup code"**: a patch update is needed. Send a bug report.
 
-Still stuck? Press **Copy bug report** (on the error or under Help) and paste it into a new issue.
+### Other installer problems
+
+- **"Access is denied":** this can happen if the game is installed under `C:\Program Files`. Close the game and launcher,
+  right-click the installer and choose **Run as administrator**. Other installs don't need administrator rights.
+- **Slow or stuck download:** download the zip from the [latest release](../../releases/latest) yourself and put it next to
+  the installer.
+- **The window won't open:** run `LoTM-English-Patch-Installer.exe --console` for a text menu.
 
 ### Hook Finder (for newer game versions)
 
@@ -166,41 +229,41 @@ allow it (no need to turn your antivirus off).
 
 ## Known issues and work in progress
 
-- **Text that still doesn't fit:** TextFit is tuned menu by menu, and new fixes arrive each release. Text can still
-  run off the screen in windowed mode.
-- **Some menus need to be opened twice for text to fit:** the first time you open certain menus in a session, the
-  English text may not be resized yet and can spill out of its box. Close the menu and open it again and the text will
-  fit. You only need to do this once per game session: after that, the menu stays fixed until you restart the game.
-  One example is the **Shop** menu on the bottom bar.
-- **Pictures with Chinese lettering:** some still have no English version, such as the critical-hit popup (drawn by
-  the game engine).
-- **PvP Victory/Defeat badges** can switch back to Chinese after changing tabs.
-- **Server announcements** aren't translated yet.
-- **Backlund (2.9.2):** nearly all new lines are in English now, as first drafts; some new menus don't fit yet.
-  Newer full downloads (game version 2423112) are supported from 2.9.3 on. If the game shows a **black screen** after the Backlund update, install or Repair with 2.9.0 or later (the
-  2.8.6 files bring the black screen back).
-- **After a big game update**, new or changed text appears in Chinese until it's reviewed and released. If the
-  update changes the game's startup code, the patch can't load at all until a patch update adds support; the
-  installer says so instead of changing anything.
+- **Backlund:** in good shape overall, but parts of it unlock over time, so I can only check them as they open. You may
+  still find some odd wording, a leftover Chinese line or text that doesn't fit.
+- **Text that still doesn't fit:** I tune TextFit menu by menu, and new fixes arrive each release. Text can still run off
+  the screen in windowed mode.
+- **Some menus need to be opened twice for text to fit:** the first time you open certain menus in a session, such as the
+  **Shop** on the bottom bar, the English text can spill out of its box. Close the menu and open it again; it then stays
+  fixed until you restart the game.
+- **Sentences you have to type:** when you switch Pathways, the game checks the sentence you type against the Chinese
+  original, so it stays in Chinese. Press **Fill In All**, or copy it from the [2.9.6 release notes](../../releases/tag/v2.9.6).
+- **Pictures with Chinese lettering:** some still have no English version, such as the critical-hit popup (drawn by the
+  game engine). The PvP Victory/Defeat badges can switch back to Chinese after changing tabs.
+- **Server announcements and in-game web event pages** aren't translated yet.
 - **Performance:** the patch works live while you play, so expect a little slowdown when menus open or a lot of text
   appears. My tests showed no measurable DPS loss, but every PC is different.
 
 ---
 
-## Report a bug
+## History and credits
 
-Reports are the fastest way to get things fixed. Open an issue on the [Issues](../../issues) tab and include:
+This patch continues the work of **Lani27**, who built and maintained the
+[original English patch](https://github.com/Lani27/lord-of-mysteries-english-patch) up to version 2.7.6. A large game
+update in late 2026 broke much of it, and Lani27 stepped away and handed the project over so it could continue. I'm
+Squid, and I've maintained it since 2.8.0.
 
-1. **A screenshot** of the problem (untranslated text, text running out of a button, overlapping words, cut-off
-   sentences, a wrong name).
-2. **Where it is:** the menu or screen name and how you got there (for example "Club > Arcane Offering").
-3. **Your patch version** (shown in the installer) and **your launcher** (TapTap, Bilibili or official).
-4. For a wrong translation or name, the **English you'd expect**, if you know it.
+Lani27's work is still the foundation:
 
-Several problems in one report are fine, one screenshot each. For installer errors, press **Copy bug report** in
-the installer (under Help, or on the error message) and paste it into the issue. It lists your game version, launcher,
-the state of the game's startup file and the error, without your Windows user name. It is also saved as
-`C7\Saved\LotmEnglishPatch\bug-report.txt`.
+- **Source code:** the original patcher, the mod loader that lets the game load English text at startup, the Lua
+  runtime fixes (menus, settings, chat, server schedule, DLSS menu unlock), the Lord of Mysteries Combat Meter (DPS
+  meter), the chat window, and the authoring and build tools.
+- **Translations:** about 149,000 Chinese-to-English lines covering quests, items, skills, menus and dialogue, plus
+  their glossary of terms.
+- **Images:** English versions of pictures with Chinese lettering (rarity badges, dice and match results,
+  achievements, HUD labels and more).
+
+Thank you, Lani27, and thank you to every player who has sent a screenshot or a bug report.
 
 ---
 
